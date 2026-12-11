@@ -1,0 +1,30 @@
+Free stock photos from Unsplash (https://unsplash.com/license). Free to use commercially; credit is appreciated but not required.
+Replace them with your own product photos from the admin panel any time.
+
+necklace-temple.jpg  <-  https://images.unsplash.com/photo-1601121141461-9d6647bca1ed
+necklace-kundan.jpg  <-  https://images.unsplash.com/photo-1721807644561-9efcabee5c42
+necklace-bridal-closeup.jpg  <-  https://images.unsplash.com/flagged/photo-1570055349452-29232699cc63
+necklace-delicate.jpg  <-  https://images.unsplash.com/photo-1633934542430-0905ccb5f050
+jhumka.jpg  <-  https://images.unsplash.com/photo-1651160670627-2896ddf7822f
+earring-chandbali.jpg  <-  https://images.unsplash.com/photo-1648291531524-97afa1c2ac30
+earring-hoops.jpg  <-  https://images.unsplash.com/photo-1617038220319-276d3cfab638
+rings-box.jpg  <-  https://images.unsplash.com/photo-1631982690223-8aa4be0a2497
+rings-ornate.jpg  <-  https://images.unsplash.com/photo-1787769499079-a74680d35ad5
+bangles.jpg  <-  https://images.unsplash.com/photo-1786052347285-3ad7f12c738f
+bracelets.jpg  <-  https://images.unsplash.com/photo-1777999745587-31af0844db6c
+pendant-oval.jpg  <-  https://images.unsplash.com/photo-1783541507490-edb026e2a961
+pendant-model.jpg  <-  https://images.unsplash.com/photo-1620656798579-1984d9e87df7
+chain-bracelet.jpg  <-  https://images.unsplash.com/photo-1602173574767-37ac01994b2a
+necklace-display.jpg  <-  https://images.unsplash.com/photo-1722410180687-b05b50922362
+chain-delicate.jpg  <-  https://images.unsplash.com/photo-1728544804232-ab824bdbff25
+bride-nath.jpg  <-  https://images.unsplash.com/photo-1787831398033-d70495c1e8a4
+bride-red.jpg  <-  https://images.unsplash.com/photo-1594140700783-f9e70c7abc25
+gold-bars-coins.jpg  <-  https://images.unsplash.com/photo-1624365168056-daf44387e2ae
+bride-smile.jpg  <-  https://images.unsplash.com/photo-1756483560049-e7b2208f99a0
+bride-veil.jpg  <-  https://images.unsplash.com/photo-1600685890506-593fdf55949b
+bride-full.jpg  <-  https://images.unsplash.com/photo-1617633150878-7df1d12a9a57
+store-showcase.jpg  <-  https://images.unsplash.com/photo-1629212093109-354efe3fc541
+store-trays.jpg  <-  https://images.unsplash.com/photo-1650389236412-e7413cbcf2fe
+store-display.jpg  <-  https://images.unsplash.com/photo-1724986481830-4e7b781c2bd1
+earring-moment.jpg  <-  https://images.unsplash.com/photo-1763578590148-fbac0711f3b2
+jhumka-rows.jpg  <-  https://images.unsplash.com/photo-1762686130435-897de4b26aac
